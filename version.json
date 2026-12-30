@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "0.11",
-  "datei": "massagesessel-app-0.11.apk",
-  "sha256": "2bbdbda6087d70c2dc67079e78dc02cd55e7a2a92c600c1e771d53173510c012",
-  "neu": "Die App heißt jetzt Massagesessel-App. Unter „Nicht verstanden“ steht, wie die Sätze in die App kommen."
+  "versionCode": 14,
+  "versionName": "0.12",
+  "datei": "massagesessel-app-0.12.apk",
+  "sha256": "ab375b83c29c824203a608be38447b95a5e430d891d68d38aabd45bb351b24c0",
+  "neu": "Das Mikrofon bleibt durchgehend offen, ohne Piepton: Die App prüft beim ersten Start selbst, welche Erkennung still funktioniert, und bleibt dabei. Geht keine, wird der Piepton stummgeschaltet, solange keine Musik läuft."
 }
