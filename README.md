@@ -2,9 +2,36 @@
 
 Testversion einer Android-App für den Massagesessel. Hier liegen nur die App-Datei und die Angaben zur neuesten Version, die die App beim Update liest.
 
-[Version 0.17 laden](https://raw.githubusercontent.com/marco-mh/sessel-app/main/massagesessel-app-0.17.apk)
+[Version 0.18 laden](https://raw.githubusercontent.com/marco-mh/sessel-app/main/massagesessel-app-0.18.apk)
 
 ## Was ist neu
+
+### Version 0.18 vom 31.12.2026
+
+**Neu**
+
+- Das Fenster „Was ist neu“ hat eine eigene Rubrik für Sprachbefehle.
+- Die Liste „Nicht verstanden“ zeigt beim Teilen, mit welcher Version ein Satz gesammelt wurde.
+- Die Seite Musik zeigt Titel, Interpret, Cover und Position von Apple Music auf dem Tablet.
+- Playlists aus Apple Music lassen sich auf der Seite Musik und per Sprache starten, sofern Apple Music sie freigibt. Den Stand zeigt die Hilfe unter „Apple Music“.
+
+**Sprachbefehle ergänzt**
+
+- „Halte die Massage an“, „Stoppt die Massage“: beendet die Massage
+- „Ja, schalte die Massage ein“, „Ja, du könntest die Massage starten“: nimmt den Vorschlag von Elke an
+- „Wärme und sanften Modus einschalten“: Wärme und Stärke in einem Satz
+- „Fahre Position 0“: fährt in die Normalposition
+- „Fahre alles hoch“, „Fahre alles runter“: bewegt die Liege 10 Sekunden lang
+- „Gehe zu Speichern“: öffnet die Seite Speicher
+- „Danke“: Elke antwortet, auch ohne ihren Namen
+
+**Geändert**
+
+- Elke sagt den Beginn der Massage erst an, wenn der Körperscan fertig ist. Auch die Musik beginnt erst dann.
+
+**Behoben**
+
+- Der Gesundheitscheck zählte in der App als Massage: Die App sprang auf Home und Elke sagte nach dem Ergebnis das Ende einer Massage an.
 
 ### Version 0.17 vom 30.12.2026
 
@@ -20,23 +47,26 @@ Testversion einer Android-App für den Massagesessel. Hier liegen nur die App-Da
 
 ### Version 0.16 vom 30.12.2026
 
-**Neu**
+**Sprachbefehle ergänzt**
 
-- „Starten“ und „Kannst du anfangen“ nehmen einen offenen Vorschlag von Elke an.
-- Wärme und Stärke in einem Satz: „Ja, schalte die Wärme ein und den sanften Modus“.
-- „Fahre Position 1“ und „Fahre Position 2“ fahren in Zero 1 und Zero 2.
-- „Bernstein“, „Lila“, „Blau“ und „Pink“ gehen auch als einzelnes Wort.
-- Elke versteht mehr Lob, zum Beispiel „Super“.
-
-**Behoben**
-
-- Sätze aus deiner Liste „Nicht verstanden“ zu Fußrollen, Luft an den Beinen und zum Wechseln der Seite werden jetzt erkannt.
+- „Starten“, „Kannst du anfangen“: nimmt den offenen Vorschlag von Elke an
+- „Ja, schalte die Wärme ein und den sanften Modus“: Wärme und Stärke in einem Satz
+- „Ich will heute einfach entspannen“: Elke schlägt ein Programm vor
+- „Fahre Position 1“, „Fahre im Zero 1“: fährt in Zero 1
+- „Fahre Position 2“, „Fahre im Zero 2“: fährt in Zero 2
+- „Fußrollen wieder auf Stufe 3“: stellt die Fußrollen ein
+- „Die Luft an den Beinen wird nicht abgeschaltet“: schaltet die Luft unten aus
+- „Bernstein“, „Lila“, „Blau“, „Pink“: schaltet das Licht ein, auch als „Bernsteinlicht“
+- „Geht zu Musik“: wechselt die Seite, geht mit jeder Seite
+- „Super“, „Klasse“, „Perfekt“: Elke freut sich über das Lob
 
 ### Version 0.15 vom 30.12.2026
 
-**Neu**
+**Sprachbefehle ergänzt**
 
-- Licht per Sprache: Lila, Bernstein, Blau, Pink, Entspannt, Hell und Aus.
+- „Schalte Bernstein ein“, „Bernstein einschalten“, „Schalte Licht Bernstein ein“: schaltet das Licht ein
+- Das geht mit Lila, Bernstein, Blau, Pink, Entspannt und Hell
+- „Licht aus“: schaltet das Licht aus
 
 **Geändert**
 
@@ -52,7 +82,10 @@ Testversion einer Android-App für den Massagesessel. Hier liegen nur die App-Da
 
 - Der Bildschirm geht mit dem Sessel aus und wieder an.
 - Begrüßung, sobald der Sessel an und per Bluetooth verbunden ist.
-- Neue Sätze für den Gesundheitscheck.
+
+**Sprachbefehle ergänzt**
+
+- „Gesundheitscheck wäre gut“, „Macht Gesundheitscheck“: startet den Gesundheitscheck
 
 **Behoben**
 
@@ -60,9 +93,9 @@ Testversion einer Android-App für den Massagesessel. Hier liegen nur die App-Da
 
 ### Version 0.13 vom 30.12.2026
 
-**Neu**
+**Sprachbefehle ergänzt**
 
-- Neuer Satz: „Wir können einen Gesundheitscheck machen“.
+- „Wir können einen Gesundheitscheck machen“: startet den Gesundheitscheck
 
 **Behoben**
 
