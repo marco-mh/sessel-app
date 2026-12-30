@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "0.10",
-  "datei": "sessel-test-0.10.apk",
-  "sha256": "82f7b1c6b56eac0efa035ccb5b62ee32f606e189021ed2edacd44d84557c88d7",
-  "neu": "Neu unter Einstellung, Sprachsteuerung: „Nicht verstanden“ zeigt alle Sätze, die die App nicht kannte. Du kannst sie löschen oder als Textdatei teilen."
+  "versionCode": 13,
+  "versionName": "0.11",
+  "datei": "massagesessel-app-0.11.apk",
+  "sha256": "2bbdbda6087d70c2dc67079e78dc02cd55e7a2a92c600c1e771d53173510c012",
+  "neu": "Die App heißt jetzt Massagesessel-App. Unter „Nicht verstanden“ steht, wie die Sätze in die App kommen."
 }
