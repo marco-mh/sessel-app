@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "0.5",
-  "datei": "sessel-test-0.5.apk",
-  "sha256": "91484f3b7fb7334dfa6c1eb2e6dda61e5e451a9dbc4cf5772852d6f5cf346272",
-  "neu": "Die Versionsnummer steht jetzt groß oben rechts in den Einstellungen und auf der Update-Seite."
+  "versionCode": 6,
+  "versionName": "0.6",
+  "datei": "sessel-test-0.6.apk",
+  "sha256": "fb399af98c68fcd41c9fbfbd95b609c9f6953189cdc0f8ce1d5eeccad87840da",
+  "neu": "Die Taste „Update“ findet neue Versionen jetzt sofort, ohne Wartezeit."
 }
