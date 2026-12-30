@@ -1,10 +1,26 @@
 {
-  "versionCode": 20,
-  "versionName": "0.18",
-  "datei": "massagesessel-app-0.18.apk",
-  "sha256": "90af0da63f6c65821f6259a11361ac9a0b929d0bd18c643a477ac910eb913cdd",
-  "neu": "Neu:\n• Das Fenster „Was ist neu“ hat eine eigene Rubrik für Sprachbefehle.\n• Die Liste „Nicht verstanden“ zeigt beim Teilen, mit welcher Version ein Satz gesammelt wurde.\n• Die Seite Musik zeigt Titel, Interpret, Cover und Position von Apple Music auf dem Tablet.\n• Playlists aus Apple Music lassen sich auf der Seite Musik und per Sprache starten, sofern Apple Music sie freigibt. Den Stand zeigt die Hilfe unter „Apple Music“.\nSprachbefehle ergänzt:\n• „Halte die Massage an“, „Stoppt die Massage“: beendet die Massage\n• „Ja, schalte die Massage ein“, „Ja, du könntest die Massage starten“: nimmt den Vorschlag von Elke an\n• „Wärme und sanften Modus einschalten“: Wärme und Stärke in einem Satz\n• „Fahre Position 0“: fährt in die Normalposition\n• „Fahre alles hoch“, „Fahre alles runter“: bewegt die Liege 10 Sekunden lang\n• „Gehe zu Speichern“: öffnet die Seite Speicher\n• „Danke“: Elke antwortet, auch ohne ihren Namen\nGeändert:\n• Elke sagt den Beginn der Massage erst an, wenn der Körperscan fertig ist. Auch die Musik beginnt erst dann.\nBehoben:\n• Der Gesundheitscheck zählte in der App als Massage: Die App sprang auf Home und Elke sagte nach dem Ergebnis das Ende einer Massage an.",
+  "versionCode": 21,
+  "versionName": "1.0.0",
+  "datei": "massagesessel-app-1.0.0.apk",
+  "sha256": "5f89587cfd3902f609a73fe8392e7bf7e6a2d32c141602df9a643213396bad3e",
+  "neu": "Neu:\n• Home zeigt in einem Feld oben, in welche Position der Sessel gerade fährt: Normalposition, Zero I oder Zero II.\n• Passiert auf einer anderen Seite 10 Sekunden lang nichts, schaltet die App zurück auf Home.\n• Playlists hinzufügen: In Apple Music die Playlist öffnen, „Teilen“ antippen und Massagesessel-App wählen. Sie steht danach auf der Seite Musik und lässt sich per Sprache starten.\n• Mit dem Benachrichtigungszugriff startet die App Playlists im Hintergrund, Apple Music kommt dabei nicht nach vorn. Klappt das nicht, öffnet die App sie dort. Nach dem Tippen auf Wiedergabe kommt die App zurück.\nGeändert:\n• Massageende: 20 Sekunden lang bleibt alles, wie es ist. Dann sagt Elke das Ende an, und erst danach fährt der Sessel hoch und das Licht wechselt.\nBehoben:\n• Am Anfang einer Ansage fehlten die ersten Buchstaben. Vor jeder Ansage weckt jetzt wieder ein kurzes Rauschen die Lautsprecher vom Sessel.",
   "verlauf": [
+    {
+      "version": "1.0.0",
+      "datum": "31.12.2026",
+      "neu": [
+        "Home zeigt in einem Feld oben, in welche Position der Sessel gerade fährt: Normalposition, Zero I oder Zero II.",
+        "Passiert auf einer anderen Seite 10 Sekunden lang nichts, schaltet die App zurück auf Home.",
+        "Playlists hinzufügen: In Apple Music die Playlist öffnen, „Teilen“ antippen und Massagesessel-App wählen. Sie steht danach auf der Seite Musik und lässt sich per Sprache starten.",
+        "Mit dem Benachrichtigungszugriff startet die App Playlists im Hintergrund, Apple Music kommt dabei nicht nach vorn. Klappt das nicht, öffnet die App sie dort. Nach dem Tippen auf Wiedergabe kommt die App zurück."
+      ],
+      "geaendert": [
+        "Massageende: 20 Sekunden lang bleibt alles, wie es ist. Dann sagt Elke das Ende an, und erst danach fährt der Sessel hoch und das Licht wechselt."
+      ],
+      "behoben": [
+        "Am Anfang einer Ansage fehlten die ersten Buchstaben. Vor jeder Ansage weckt jetzt wieder ein kurzes Rauschen die Lautsprecher vom Sessel."
+      ]
+    },
     {
       "version": "0.18",
       "datum": "31.12.2026",

@@ -2,9 +2,26 @@
 
 Testversion einer Android-App für den Massagesessel. Hier liegen nur die App-Datei und die Angaben zur neuesten Version, die die App beim Update liest.
 
-[Version 0.18 laden](https://raw.githubusercontent.com/marco-mh/sessel-app/main/massagesessel-app-0.18.apk)
+[Version 1.0.0 laden](https://raw.githubusercontent.com/marco-mh/sessel-app/main/massagesessel-app-1.0.0.apk)
 
 ## Was ist neu
+
+### Version 1.0.0 vom 31.12.2026
+
+**Neu**
+
+- Home zeigt in einem Feld oben, in welche Position der Sessel gerade fährt: Normalposition, Zero I oder Zero II.
+- Passiert auf einer anderen Seite 10 Sekunden lang nichts, schaltet die App zurück auf Home.
+- Playlists hinzufügen: In Apple Music die Playlist öffnen, „Teilen“ antippen und Massagesessel-App wählen. Sie steht danach auf der Seite Musik und lässt sich per Sprache starten.
+- Mit dem Benachrichtigungszugriff startet die App Playlists im Hintergrund, Apple Music kommt dabei nicht nach vorn. Klappt das nicht, öffnet die App sie dort. Nach dem Tippen auf Wiedergabe kommt die App zurück.
+
+**Geändert**
+
+- Massageende: 20 Sekunden lang bleibt alles, wie es ist. Dann sagt Elke das Ende an, und erst danach fährt der Sessel hoch und das Licht wechselt.
+
+**Behoben**
+
+- Am Anfang einer Ansage fehlten die ersten Buchstaben. Vor jeder Ansage weckt jetzt wieder ein kurzes Rauschen die Lautsprecher vom Sessel.
 
 ### Version 0.18 vom 31.12.2026
 
