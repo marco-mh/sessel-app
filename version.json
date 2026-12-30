@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "0.13",
-  "datei": "massagesessel-app-0.13.apk",
-  "sha256": "4008037693cd85587869b15de77bf374d3a475cdd2df58b2edb55f63835c552d",
-  "neu": "Stilles Zuhören repariert: Die App liest jetzt auch die Zwischenergebnisse der Spracherkennung und kann damit ohne Piepton dauerhaft zuhören. Neuer Satz: Wir können einen Gesundheitscheck machen."
+  "versionCode": 16,
+  "versionName": "0.14",
+  "datei": "massagesessel-app-0.14.apk",
+  "sha256": "8ed2cac235e5b00be65869634dd9aa0bdb0de17271731dcdaa7828585bd75320",
+  "neu": "Gesundheitscheck wird nicht mehr von der Massage-Ansage unterbrochen. Begrüßung, sobald der Sessel an und per Bluetooth verbunden ist. Bildschirm geht mit dem Sessel aus und wieder an. Neue Sprachsätze."
 }
