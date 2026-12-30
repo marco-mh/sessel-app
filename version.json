@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "0.8",
-  "datei": "sessel-test-0.8.apk",
-  "sha256": "ad163ec14d79c8ffb8de011e2fa94b565004c164bc697a72bff364b531dc9e07",
-  "neu": "Komplettes Dashboard wie in Home Assistant mit allen Seiten und Sprachbefehlen. Mikrofon offen, solange die App offen ist. Elke nach Anmeldung bei Home Assistant. Neue Einstellungsseite. Update-Fenster und Neustart von selbst."
+  "versionCode": 9,
+  "versionName": "0.9",
+  "datei": "sessel-test-0.9.apk",
+  "sha256": "5e9d4476afdabc38dc24efdc49d95a9979584352354e03de1e221239b5c43083",
+  "neu": "Alles kommt vom Tablet: Elke wird einmal geladen und spricht dann ohne Home Assistant. Musik läuft über Apple Music auf dem Tablet. Home Assistant schaltet nur noch Licht und Steckdosen."
 }
