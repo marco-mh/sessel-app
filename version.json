@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "0.6",
-  "datei": "sessel-test-0.6.apk",
-  "sha256": "fb399af98c68fcd41c9fbfbd95b609c9f6953189cdc0f8ce1d5eeccad87840da",
-  "neu": "Die Taste „Update“ findet neue Versionen jetzt sofort, ohne Wartezeit."
+  "versionCode": 7,
+  "versionName": "0.7",
+  "datei": "sessel-test-0.7.apk",
+  "sha256": "964a4ebf0bdef34f4da2809a126ba4d730a30fd54c29fc6b8bbde75d5282d3e4",
+  "neu": "Neue Taste „GitHub-Seite öffnen“ auf der Update-Seite."
 }
