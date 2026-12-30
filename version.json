@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "0.9",
-  "datei": "sessel-test-0.9.apk",
-  "sha256": "5e9d4476afdabc38dc24efdc49d95a9979584352354e03de1e221239b5c43083",
-  "neu": "Alles kommt vom Tablet: Elke wird einmal geladen und spricht dann ohne Home Assistant. Musik läuft über Apple Music auf dem Tablet. Home Assistant schaltet nur noch Licht und Steckdosen."
+  "versionCode": 10,
+  "versionName": "0.9.1",
+  "datei": "sessel-test-0.9.1.apk",
+  "sha256": "6882ab8090bc2fd02992c4add634bc31334f06256a6cace12ce4dbd73ef7cf39",
+  "neu": "Behebt den Fehler, dass die App nur „Webseite nicht verfügbar“ gezeigt hat. Neu seit 0.8: Elke und Musik kommen vom Tablet."
 }
