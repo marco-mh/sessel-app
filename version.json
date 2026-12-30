@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "0.12",
-  "datei": "massagesessel-app-0.12.apk",
-  "sha256": "ab375b83c29c824203a608be38447b95a5e430d891d68d38aabd45bb351b24c0",
-  "neu": "Das Mikrofon bleibt durchgehend offen, ohne Piepton: Die App prüft beim ersten Start selbst, welche Erkennung still funktioniert, und bleibt dabei. Geht keine, wird der Piepton stummgeschaltet, solange keine Musik läuft."
+  "versionCode": 15,
+  "versionName": "0.13",
+  "datei": "massagesessel-app-0.13.apk",
+  "sha256": "4008037693cd85587869b15de77bf374d3a475cdd2df58b2edb55f63835c552d",
+  "neu": "Stilles Zuhören repariert: Die App liest jetzt auch die Zwischenergebnisse der Spracherkennung und kann damit ohne Piepton dauerhaft zuhören. Neuer Satz: Wir können einen Gesundheitscheck machen."
 }
