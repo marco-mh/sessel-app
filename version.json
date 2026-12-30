@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "0.7",
-  "datei": "sessel-test-0.7.apk",
-  "sha256": "964a4ebf0bdef34f4da2809a126ba4d730a30fd54c29fc6b8bbde75d5282d3e4",
-  "neu": "Neue Taste „GitHub-Seite öffnen“ auf der Update-Seite."
+  "versionCode": 8,
+  "versionName": "0.8",
+  "datei": "sessel-test-0.8.apk",
+  "sha256": "ad163ec14d79c8ffb8de011e2fa94b565004c164bc697a72bff364b531dc9e07",
+  "neu": "Komplettes Dashboard wie in Home Assistant mit allen Seiten und Sprachbefehlen. Mikrofon offen, solange die App offen ist. Elke nach Anmeldung bei Home Assistant. Neue Einstellungsseite. Update-Fenster und Neustart von selbst."
 }
