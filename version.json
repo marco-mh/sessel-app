@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "0.14",
-  "datei": "massagesessel-app-0.14.apk",
-  "sha256": "8ed2cac235e5b00be65869634dd9aa0bdb0de17271731dcdaa7828585bd75320",
-  "neu": "Gesundheitscheck wird nicht mehr von der Massage-Ansage unterbrochen. Begrüßung, sobald der Sessel an und per Bluetooth verbunden ist. Bildschirm geht mit dem Sessel aus und wieder an. Neue Sprachsätze."
+  "versionCode": 17,
+  "versionName": "0.15",
+  "datei": "massagesessel-app-0.15.apk",
+  "sha256": "998c278622d1941798287b16ceb7b4e6880aec2f1cd4e4aff21b6f9865db37bb",
+  "neu": "Licht per Sprache: Lila, Bernstein, Blau, Pink, Entspannt, Hell und Aus. Bernstein, Pink und Entspannt gingen bisher nicht. In Programm 10 sagt die App jetzt, dass sich die Luft an den Beinen nicht abschalten lässt."
 }
