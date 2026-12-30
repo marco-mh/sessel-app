@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "0.9.2",
-  "datei": "sessel-test-0.9.2.apk",
-  "sha256": "5bdde59e7aa93b68059d2fd089c872b4189ff8f303356d4bf0bba62ad123c63e",
-  "neu": "Neu unter Einstellung, Sprachsteuerung: Sprachassistent wählen. Die Suche nach Home Assistant schlägt nur noch Adressen vor, die wirklich antworten."
+  "versionCode": 12,
+  "versionName": "0.10",
+  "datei": "sessel-test-0.10.apk",
+  "sha256": "82f7b1c6b56eac0efa035ccb5b62ee32f606e189021ed2edacd44d84557c88d7",
+  "neu": "Neu unter Einstellung, Sprachsteuerung: „Nicht verstanden“ zeigt alle Sätze, die die App nicht kannte. Du kannst sie löschen oder als Textdatei teilen."
 }
