@@ -2,9 +2,15 @@
 
 Testversion einer Android-App für den Massagesessel. Hier liegen nur die App-Datei und die Angaben zur neuesten Version, die die App beim Update liest.
 
-[Version 1.0.2 laden](https://raw.githubusercontent.com/marco-mh/sessel-app/main/massagesessel-app-1.0.2.apk)
+[Version 1.0.3 laden](https://raw.githubusercontent.com/marco-mh/sessel-app/main/massagesessel-app-1.0.3.apk)
 
 ## Was ist neu
+
+### Version 1.0.3 vom 31.12.2026
+
+**Behoben**
+
+- In 1.0.2 war der Inhalt der Seiten verschoben und die Programmliste unten abgeschnitten.
 
 ### Version 1.0.2 vom 31.12.2026
 
