@@ -2,9 +2,19 @@
 
 Testversion einer Android-App für den Massagesessel. Hier liegen nur die App-Datei und die Angaben zur neuesten Version, die die App beim Update liest.
 
-[Version 1.0.3 laden](https://raw.githubusercontent.com/marco-mh/sessel-app/main/massagesessel-app-1.0.3.apk)
+[Version 1.0.4 laden](https://raw.githubusercontent.com/marco-mh/sessel-app/main/massagesessel-app-1.0.4.apk)
 
 ## Was ist neu
+
+### Version 1.0.4 vom 31.12.2026
+
+**Neu**
+
+- Einstellung, „Anzeige“: „Weicher Seitenwechsel“ lässt sich an- und abschalten.
+
+**Behoben**
+
+- Die Seiten blendeten nicht ein, wenn am Tablet Animationen abgeschaltet sind. Das Einblenden dauert jetzt auch etwas länger.
 
 ### Version 1.0.3 vom 31.12.2026
 

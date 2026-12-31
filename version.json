@@ -1,11 +1,21 @@
 {
-  "versionCode": 24,
-  "versionName": "1.0.3",
-  "zeit": 1798680619,
-  "datei": "massagesessel-app-1.0.3.apk",
-  "sha256": "0de121d26f2ab57e28b16b7bdeba2e4bc37c3fa9f82791951be089129237ca71",
-  "neu": "Behoben:\n• In 1.0.2 war der Inhalt der Seiten verschoben und die Programmliste unten abgeschnitten.",
+  "versionCode": 25,
+  "versionName": "1.0.4",
+  "zeit": 1798719683,
+  "datei": "massagesessel-app-1.0.4.apk",
+  "sha256": "a628494155d43093405f7c1294e3ae14b717edb76cb7ab3b2f9776684e197644",
+  "neu": "Neu:\n• Einstellung, „Anzeige“: „Weicher Seitenwechsel“ lässt sich an- und abschalten.\nBehoben:\n• Die Seiten blendeten nicht ein, wenn am Tablet Animationen abgeschaltet sind. Das Einblenden dauert jetzt auch etwas länger.",
   "verlauf": [
+    {
+      "version": "1.0.4",
+      "datum": "31.12.2026",
+      "neu": [
+        "Einstellung, „Anzeige“: „Weicher Seitenwechsel“ lässt sich an- und abschalten."
+      ],
+      "behoben": [
+        "Die Seiten blendeten nicht ein, wenn am Tablet Animationen abgeschaltet sind. Das Einblenden dauert jetzt auch etwas länger."
+      ]
+    },
     {
       "version": "1.0.3",
       "datum": "31.12.2026",
