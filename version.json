@@ -1,11 +1,36 @@
 {
-  "versionCode": 22,
-  "versionName": "1.0.1",
-  "zeit": 1798676318,
-  "datei": "massagesessel-app-1.0.1.apk",
-  "sha256": "e65a7479c52cd675ab7926b4d0cca7782aefdfe5f941e12bcf511f013ca8961b",
-  "neu": "Neu:\n• Einstellung, Anzeige: „Zurück auf Home“ ein- und ausschalten und die Wartezeit selbst wählen, von 5 Sekunden bis 10 Minuten.\n• Einstellung, „Vorlauf vor Ansagen“: 2 bis 5 Sekunden, mit Hörprobe beim Antippen.\n• Die Hilfe zeigt unter „Apple Music“, über welchen Weg die letzte Playlist gestartet ist.\nGeändert:\n• Zurück auf Home geht es erst nach 20 Sekunden ohne Bedienung.\n• Ist eine neue Version seit einer Stunde online und noch nicht geladen, öffnet die App von selbst ein Fenster. „Später“ verschiebt es um eine Stunde.\n• Die App sieht alle 10 Minuten nach Updates. Vorher zeigt Einstellung, Updates, dass eine neue Version da ist.\nBehoben:\n• Kurze Ansagen waren kaum zu hören. Das Rauschen davor dauert jetzt 3 Sekunden, bis die Lautsprecher vom Sessel wach sind.\n• „Spiele Playlist …“ brach mit „Apple Music gibt diese Liste nicht heraus“ ab. Die App schickt den Namen jetzt direkt an Apple Music.\n• „Playlist hinzufügen“ fehlte auf der Seite Musik.",
+  "versionCode": 23,
+  "versionName": "1.0.2",
+  "zeit": 1798680347,
+  "datei": "massagesessel-app-1.0.2.apk",
+  "sha256": "d1d123973e1c3dc542196ff81d065ef718ff0813d3e238fe28e5fd0daf3bfc1c",
+  "neu": "Neu:\n• In Apple Music weitersprechen: Findet die App eine Playlist nicht und öffnet Apple Music, bleibt das Mikrofon an. Sag einfach den Künstler. Läuft die Musik, kommt die App von selbst zurück. „Zurück“ geht auch.\n• Fehlerprotokoll unter Einstellung, „Updates und Protokoll“: einschalten, Fehler nachstellen, als Datei teilen.\n• Die Hilfe zeigt unter „Ansagen“, wie die letzten drei Ansagen abgespielt wurden.\n• Einstellung, „Ansagen und Töne“: Das Rauschen vor den Ansagen lässt sich abschalten. Fehlen dann am Anfang Wörter, schalte es wieder ein.\nSprachbefehle ergänzt:\n• Freie Antworten auf einen Vorschlag, zum Beispiel „Ja, schalte Wärme und Modus sanft ein“. Die Reihenfolge der Wörter ist jetzt egal.\n• „Schlag mir irgendwas vor“, „Kannst du mir was vorschlagen?“\n• „Spiele Rock“, „Spiel mal was von …“: sucht den Namen direkt in Apple Music.\n• „Gehen zu Musik“ und ein falsch verstandenes „Gesundheitscheck“.\nGeändert:\n• Läuft Musik, spielt sie während einer Ansage leiser weiter, statt anzuhalten. Nur wenn Elke etwas fragt, macht die Musik danach Pause, bis du geantwortet hast.\n• Einstellung: Jede Rubrik lässt sich aus- und einklappen. Zugeklappt steht der Stand darunter, zum Beispiel „Verbunden“.\n• Steckdose vom Sessel aus: Der Bildschirm geht jetzt nach wenigen Sekunden aus, wenn Home Assistant angemeldet ist, sonst nach etwa einer halben Minute. Bisher dauerte es bis zu zwei Minuten.\n• Beim Wechsel blenden die Seiten weich ein.\nBehoben:\n• Ansagen über Bluetooth waren mit Apple Music kaum zu hören. Android meldet dem Lautsprecher jetzt auch bei Ansagen, dass Ton läuft.",
   "verlauf": [
+    {
+      "version": "1.0.2",
+      "datum": "31.12.2026",
+      "geaendert": [
+        "Läuft Musik, spielt sie während einer Ansage leiser weiter, statt anzuhalten. Nur wenn Elke etwas fragt, macht die Musik danach Pause, bis du geantwortet hast.",
+        "Einstellung: Jede Rubrik lässt sich aus- und einklappen. Zugeklappt steht der Stand darunter, zum Beispiel „Verbunden“.",
+        "Steckdose vom Sessel aus: Der Bildschirm geht jetzt nach wenigen Sekunden aus, wenn Home Assistant angemeldet ist, sonst nach etwa einer halben Minute. Bisher dauerte es bis zu zwei Minuten.",
+        "Beim Wechsel blenden die Seiten weich ein."
+      ],
+      "behoben": [
+        "Ansagen über Bluetooth waren mit Apple Music kaum zu hören. Android meldet dem Lautsprecher jetzt auch bei Ansagen, dass Ton läuft."
+      ],
+      "neu": [
+        "In Apple Music weitersprechen: Findet die App eine Playlist nicht und öffnet Apple Music, bleibt das Mikrofon an. Sag einfach den Künstler. Läuft die Musik, kommt die App von selbst zurück. „Zurück“ geht auch.",
+        "Fehlerprotokoll unter Einstellung, „Updates und Protokoll“: einschalten, Fehler nachstellen, als Datei teilen.",
+        "Die Hilfe zeigt unter „Ansagen“, wie die letzten drei Ansagen abgespielt wurden.",
+        "Einstellung, „Ansagen und Töne“: Das Rauschen vor den Ansagen lässt sich abschalten. Fehlen dann am Anfang Wörter, schalte es wieder ein."
+      ],
+      "sprache": [
+        "Freie Antworten auf einen Vorschlag, zum Beispiel „Ja, schalte Wärme und Modus sanft ein“. Die Reihenfolge der Wörter ist jetzt egal.",
+        "„Schlag mir irgendwas vor“, „Kannst du mir was vorschlagen?“",
+        "„Spiele Rock“, „Spiel mal was von …“: sucht den Namen direkt in Apple Music.",
+        "„Gehen zu Musik“ und ein falsch verstandenes „Gesundheitscheck“."
+      ]
+    },
     {
       "version": "1.0.1",
       "datum": "31.12.2026",

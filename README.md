@@ -2,9 +2,36 @@
 
 Testversion einer Android-App für den Massagesessel. Hier liegen nur die App-Datei und die Angaben zur neuesten Version, die die App beim Update liest.
 
-[Version 1.0.1 laden](https://raw.githubusercontent.com/marco-mh/sessel-app/main/massagesessel-app-1.0.1.apk)
+[Version 1.0.2 laden](https://raw.githubusercontent.com/marco-mh/sessel-app/main/massagesessel-app-1.0.2.apk)
 
 ## Was ist neu
+
+### Version 1.0.2 vom 31.12.2026
+
+**Neu**
+
+- In Apple Music weitersprechen: Findet die App eine Playlist nicht und öffnet Apple Music, bleibt das Mikrofon an. Sag einfach den Künstler. Läuft die Musik, kommt die App von selbst zurück. „Zurück“ geht auch.
+- Fehlerprotokoll unter Einstellung, „Updates und Protokoll“: einschalten, Fehler nachstellen, als Datei teilen.
+- Die Hilfe zeigt unter „Ansagen“, wie die letzten drei Ansagen abgespielt wurden.
+- Einstellung, „Ansagen und Töne“: Das Rauschen vor den Ansagen lässt sich abschalten. Fehlen dann am Anfang Wörter, schalte es wieder ein.
+
+**Sprachbefehle ergänzt**
+
+- Freie Antworten auf einen Vorschlag, zum Beispiel „Ja, schalte Wärme und Modus sanft ein“. Die Reihenfolge der Wörter ist jetzt egal.
+- „Schlag mir irgendwas vor“, „Kannst du mir was vorschlagen?“
+- „Spiele Rock“, „Spiel mal was von …“: sucht den Namen direkt in Apple Music.
+- „Gehen zu Musik“ und ein falsch verstandenes „Gesundheitscheck“.
+
+**Geändert**
+
+- Läuft Musik, spielt sie während einer Ansage leiser weiter, statt anzuhalten. Nur wenn Elke etwas fragt, macht die Musik danach Pause, bis du geantwortet hast.
+- Einstellung: Jede Rubrik lässt sich aus- und einklappen. Zugeklappt steht der Stand darunter, zum Beispiel „Verbunden“.
+- Steckdose vom Sessel aus: Der Bildschirm geht jetzt nach wenigen Sekunden aus, wenn Home Assistant angemeldet ist, sonst nach etwa einer halben Minute. Bisher dauerte es bis zu zwei Minuten.
+- Beim Wechsel blenden die Seiten weich ein.
+
+**Behoben**
+
+- Ansagen über Bluetooth waren mit Apple Music kaum zu hören. Android meldet dem Lautsprecher jetzt auch bei Ansagen, dass Ton läuft.
 
 ### Version 1.0.1 vom 31.12.2026
 
