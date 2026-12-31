@@ -1,10 +1,30 @@
 {
-  "versionCode": 21,
-  "versionName": "1.0.0",
-  "datei": "massagesessel-app-1.0.0.apk",
-  "sha256": "5f89587cfd3902f609a73fe8392e7bf7e6a2d32c141602df9a643213396bad3e",
-  "neu": "Neu:\n• Home zeigt in einem Feld oben, in welche Position der Sessel gerade fährt: Normalposition, Zero I oder Zero II.\n• Passiert auf einer anderen Seite 10 Sekunden lang nichts, schaltet die App zurück auf Home.\n• Playlists hinzufügen: In Apple Music die Playlist öffnen, „Teilen“ antippen und Massagesessel-App wählen. Sie steht danach auf der Seite Musik und lässt sich per Sprache starten.\n• Mit dem Benachrichtigungszugriff startet die App Playlists im Hintergrund, Apple Music kommt dabei nicht nach vorn. Klappt das nicht, öffnet die App sie dort. Nach dem Tippen auf Wiedergabe kommt die App zurück.\nGeändert:\n• Massageende: 20 Sekunden lang bleibt alles, wie es ist. Dann sagt Elke das Ende an, und erst danach fährt der Sessel hoch und das Licht wechselt.\nBehoben:\n• Am Anfang einer Ansage fehlten die ersten Buchstaben. Vor jeder Ansage weckt jetzt wieder ein kurzes Rauschen die Lautsprecher vom Sessel.",
+  "versionCode": 22,
+  "versionName": "1.0.1",
+  "zeit": 1798676318,
+  "datei": "massagesessel-app-1.0.1.apk",
+  "sha256": "e65a7479c52cd675ab7926b4d0cca7782aefdfe5f941e12bcf511f013ca8961b",
+  "neu": "Neu:\n• Einstellung, Anzeige: „Zurück auf Home“ ein- und ausschalten und die Wartezeit selbst wählen, von 5 Sekunden bis 10 Minuten.\n• Einstellung, „Vorlauf vor Ansagen“: 2 bis 5 Sekunden, mit Hörprobe beim Antippen.\n• Die Hilfe zeigt unter „Apple Music“, über welchen Weg die letzte Playlist gestartet ist.\nGeändert:\n• Zurück auf Home geht es erst nach 20 Sekunden ohne Bedienung.\n• Ist eine neue Version seit einer Stunde online und noch nicht geladen, öffnet die App von selbst ein Fenster. „Später“ verschiebt es um eine Stunde.\n• Die App sieht alle 10 Minuten nach Updates. Vorher zeigt Einstellung, Updates, dass eine neue Version da ist.\nBehoben:\n• Kurze Ansagen waren kaum zu hören. Das Rauschen davor dauert jetzt 3 Sekunden, bis die Lautsprecher vom Sessel wach sind.\n• „Spiele Playlist …“ brach mit „Apple Music gibt diese Liste nicht heraus“ ab. Die App schickt den Namen jetzt direkt an Apple Music.\n• „Playlist hinzufügen“ fehlte auf der Seite Musik.",
   "verlauf": [
+    {
+      "version": "1.0.1",
+      "datum": "31.12.2026",
+      "geaendert": [
+        "Zurück auf Home geht es erst nach 20 Sekunden ohne Bedienung.",
+        "Ist eine neue Version seit einer Stunde online und noch nicht geladen, öffnet die App von selbst ein Fenster. „Später“ verschiebt es um eine Stunde.",
+        "Die App sieht alle 10 Minuten nach Updates. Vorher zeigt Einstellung, Updates, dass eine neue Version da ist."
+      ],
+      "behoben": [
+        "Kurze Ansagen waren kaum zu hören. Das Rauschen davor dauert jetzt 3 Sekunden, bis die Lautsprecher vom Sessel wach sind.",
+        "„Spiele Playlist …“ brach mit „Apple Music gibt diese Liste nicht heraus“ ab. Die App schickt den Namen jetzt direkt an Apple Music.",
+        "„Playlist hinzufügen“ fehlte auf der Seite Musik."
+      ],
+      "neu": [
+        "Einstellung, Anzeige: „Zurück auf Home“ ein- und ausschalten und die Wartezeit selbst wählen, von 5 Sekunden bis 10 Minuten.",
+        "Einstellung, „Vorlauf vor Ansagen“: 2 bis 5 Sekunden, mit Hörprobe beim Antippen.",
+        "Die Hilfe zeigt unter „Apple Music“, über welchen Weg die letzte Playlist gestartet ist."
+      ]
+    },
     {
       "version": "1.0.0",
       "datum": "31.12.2026",

@@ -2,9 +2,29 @@
 
 Testversion einer Android-App für den Massagesessel. Hier liegen nur die App-Datei und die Angaben zur neuesten Version, die die App beim Update liest.
 
-[Version 1.0.0 laden](https://raw.githubusercontent.com/marco-mh/sessel-app/main/massagesessel-app-1.0.0.apk)
+[Version 1.0.1 laden](https://raw.githubusercontent.com/marco-mh/sessel-app/main/massagesessel-app-1.0.1.apk)
 
 ## Was ist neu
+
+### Version 1.0.1 vom 31.12.2026
+
+**Neu**
+
+- Einstellung, Anzeige: „Zurück auf Home“ ein- und ausschalten und die Wartezeit selbst wählen, von 5 Sekunden bis 10 Minuten.
+- Einstellung, „Vorlauf vor Ansagen“: 2 bis 5 Sekunden, mit Hörprobe beim Antippen.
+- Die Hilfe zeigt unter „Apple Music“, über welchen Weg die letzte Playlist gestartet ist.
+
+**Geändert**
+
+- Zurück auf Home geht es erst nach 20 Sekunden ohne Bedienung.
+- Ist eine neue Version seit einer Stunde online und noch nicht geladen, öffnet die App von selbst ein Fenster. „Später“ verschiebt es um eine Stunde.
+- Die App sieht alle 10 Minuten nach Updates. Vorher zeigt Einstellung, Updates, dass eine neue Version da ist.
+
+**Behoben**
+
+- Kurze Ansagen waren kaum zu hören. Das Rauschen davor dauert jetzt 3 Sekunden, bis die Lautsprecher vom Sessel wach sind.
+- „Spiele Playlist …“ brach mit „Apple Music gibt diese Liste nicht heraus“ ab. Die App schickt den Namen jetzt direkt an Apple Music.
+- „Playlist hinzufügen“ fehlte auf der Seite Musik.
 
 ### Version 1.0.0 vom 31.12.2026
 
