@@ -1,11 +1,40 @@
 {
-  "versionCode": 30,
-  "versionName": "2.3.1",
-  "zeit": 1798835833,
-  "datei": "massagesessel-app-2.3.1.apk",
-  "sha256": "9dbe6969645799283e1c674d0d4123121d80462d3f6a1ec8e80871341d1f6e07",
-  "neu": "Neu:\n• Der Name des Benutzers steht oben auf jeder Seite. Antippen öffnet „Mein Bereich“.\n• Rotes „Abmelden“ in „Mein Bereich“ führt zurück zur Benutzerauswahl. Es ersetzt „Wechseln“.\n• Solange die Kamera ein Gesicht sucht, zeigt rechts ein blinkender Pfeil zur Kamera.\n• Ein erkanntes Gesicht meldet jetzt direkt an, ohne Nachfrage. Falsche Person: „Abmelden“.\n• Nicht verstandene Sätze stehen wieder in einer Datei für alle, im Ordner „Massagesessel“, „Protokolle“.\nSprachbefehle ergänzt:\n• „Abmelden“, „Melde mich ab“",
+  "versionCode": 31,
+  "versionName": "2.3.2",
+  "zeit": 1798846797,
+  "datei": "massagesessel-app-2.3.2.apk",
+  "sha256": "ec6bc420e248b20c337cd557ed2bf1ea8f120531fa610665dbc5f4fdfa46b525",
+  "neu": "Neu:\n• Vorschläge richten sich stärker nach dir: Bewertungen zählen mehr, je mehr es sind, und Programme mit „Merken“ zählen einen halben Stern extra. Das gilt jetzt auch für den Vorschlag nach dem Gesundheitscheck. Die App sagt dazu, wenn dir etwas schon gut gefallen hat.\n• Gesundheitswerte mit Erklärung: was üblich ist, was den Wert beeinflusst, wie er im Vergleich zu deinen letzten Messungen liegt und wann du ärztlich nachfragen solltest.\n• „Massage bauen“ auf der Seite „Manuell“ oder per Sprache: Die App fragt Dauer, Stelle, Technik, Stärke, Luft und Wärme ab, erklärt 4D und Shiatsu und startet die Massage. Du kannst sie auch als Profil speichern.\n• Vor jeder Massage sagt die App an, dass der Sessel jetzt deinen Rücken vermisst, mit 18 wechselnden Texten. Ruhig liegen hilft ihm dabei.\n• Ist deine Gesichtserkennung an, öffnet sich dein Bereich nur noch mit deinem Gesicht, nicht mehr durch Antippen. Erkennt dich die Kamera nicht, hilft eine PIN mit 4 Ziffern. Die App fragt beim nächsten Anmelden danach.\nSprachbefehle ergänzt:\n• „Bau mir eine schöne Massage“, auch gleich mit Wünschen: „Bau mir eine sanfte Massage für den Nacken, 20 Minuten mit Wärme“. Dazu „Was ist 4D?“, „Erklär mir Shiatsu“, „Was ist Akupunktur?“\n• „Wie waren noch mal meine Gesundheitswerte?“, „Was bedeutet mein Puls?“, „Ist mein Blutsauerstoff normal?“, „Erklär mir die Ermüdung“\n• „Starte mein Lieblingsprogramm“, „Such mir einfach ein Programm“: schlägt vor, was du am besten bewertet oder gemerkt hast\n• „Körper strecken“, „Heute war ein langer Tag im Büro“, „Ich habe mich wenig bewegt“\n• „Stell die Zeit dann auf 10 Minuten“, „Timer 20 Minuten“, „Nur eine Stufe runter“ (4D, während der Massage)\n• „Spiele das Album … von …“, „Ja, können wir machen“, „Erklär mir noch mal die aktuelle Massage“\n• „Welches ist mein Lieblingsprogramm?“, „Welches Programm habe ich am meisten benutzt?“, „Welches ist das bestbewertete Programm?“\n• „Zeig mir meine gespeicherten Programme“, „Gehe zu meinem Bereich“, „Gehe zu den Benutzereinstellungen“\n• „Stelle die Displayfarbe auf Grün“, „Mach ein Foto von mir“ (öffnet die Kamera für die Gesichtserkennung)\nGeändert:\n• Der Weg zum Schlüssel von ElevenLabs ist an das neue Menü dort angepasst. In der Anleitung unter „Ansagen und Stimme“ öffnet „API-Schlüssel holen“ direkt die richtige Seite.\nBehoben:\n• Die Musik sprang schon während des Gesundheitschecks an. Jetzt startet sie erst, wenn die Massage beginnt.\n• „Bein“ in eigenen Profilen hatte keine Wirkung. Jetzt schaltet es die Luft an den Beinen ein.",
   "verlauf": [
+    {
+      "version": "2.3.2",
+      "datum": "02.01.2027",
+      "geaendert": [
+        "Der Weg zum Schlüssel von ElevenLabs ist an das neue Menü dort angepasst. In der Anleitung unter „Ansagen und Stimme“ öffnet „API-Schlüssel holen“ direkt die richtige Seite."
+      ],
+      "sprache": [
+        "„Bau mir eine schöne Massage“, auch gleich mit Wünschen: „Bau mir eine sanfte Massage für den Nacken, 20 Minuten mit Wärme“. Dazu „Was ist 4D?“, „Erklär mir Shiatsu“, „Was ist Akupunktur?“",
+        "„Wie waren noch mal meine Gesundheitswerte?“, „Was bedeutet mein Puls?“, „Ist mein Blutsauerstoff normal?“, „Erklär mir die Ermüdung“",
+        "„Starte mein Lieblingsprogramm“, „Such mir einfach ein Programm“: schlägt vor, was du am besten bewertet oder gemerkt hast",
+        "„Körper strecken“, „Heute war ein langer Tag im Büro“, „Ich habe mich wenig bewegt“",
+        "„Stell die Zeit dann auf 10 Minuten“, „Timer 20 Minuten“, „Nur eine Stufe runter“ (4D, während der Massage)",
+        "„Spiele das Album … von …“, „Ja, können wir machen“, „Erklär mir noch mal die aktuelle Massage“",
+        "„Welches ist mein Lieblingsprogramm?“, „Welches Programm habe ich am meisten benutzt?“, „Welches ist das bestbewertete Programm?“",
+        "„Zeig mir meine gespeicherten Programme“, „Gehe zu meinem Bereich“, „Gehe zu den Benutzereinstellungen“",
+        "„Stelle die Displayfarbe auf Grün“, „Mach ein Foto von mir“ (öffnet die Kamera für die Gesichtserkennung)"
+      ],
+      "behoben": [
+        "Die Musik sprang schon während des Gesundheitschecks an. Jetzt startet sie erst, wenn die Massage beginnt.",
+        "„Bein“ in eigenen Profilen hatte keine Wirkung. Jetzt schaltet es die Luft an den Beinen ein."
+      ],
+      "neu": [
+        "Vorschläge richten sich stärker nach dir: Bewertungen zählen mehr, je mehr es sind, und Programme mit „Merken“ zählen einen halben Stern extra. Das gilt jetzt auch für den Vorschlag nach dem Gesundheitscheck. Die App sagt dazu, wenn dir etwas schon gut gefallen hat.",
+        "Gesundheitswerte mit Erklärung: was üblich ist, was den Wert beeinflusst, wie er im Vergleich zu deinen letzten Messungen liegt und wann du ärztlich nachfragen solltest.",
+        "„Massage bauen“ auf der Seite „Manuell“ oder per Sprache: Die App fragt Dauer, Stelle, Technik, Stärke, Luft und Wärme ab, erklärt 4D und Shiatsu und startet die Massage. Du kannst sie auch als Profil speichern.",
+        "Vor jeder Massage sagt die App an, dass der Sessel jetzt deinen Rücken vermisst, mit 18 wechselnden Texten. Ruhig liegen hilft ihm dabei.",
+        "Ist deine Gesichtserkennung an, öffnet sich dein Bereich nur noch mit deinem Gesicht, nicht mehr durch Antippen. Erkennt dich die Kamera nicht, hilft eine PIN mit 4 Ziffern. Die App fragt beim nächsten Anmelden danach."
+      ]
+    },
     {
       "version": "2.3.1",
       "datum": "01.01.2027",

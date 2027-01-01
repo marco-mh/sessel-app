@@ -2,9 +2,40 @@
 
 Testversion einer Android-App für den Massagesessel. Hier liegen nur die App-Datei und die Angaben zur neuesten Version, die die App beim Update liest.
 
-[Version 2.3.1 laden](https://raw.githubusercontent.com/marco-mh/sessel-app/main/massagesessel-app-2.3.1.apk)
+[Version 2.3.2 laden](https://raw.githubusercontent.com/marco-mh/sessel-app/main/massagesessel-app-2.3.2.apk)
 
 ## Was ist neu
+
+### Version 2.3.2 vom 02.01.2027
+
+**Neu**
+
+- Vorschläge richten sich stärker nach dir: Bewertungen zählen mehr, je mehr es sind, und Programme mit „Merken“ zählen einen halben Stern extra. Das gilt jetzt auch für den Vorschlag nach dem Gesundheitscheck. Die App sagt dazu, wenn dir etwas schon gut gefallen hat.
+- Gesundheitswerte mit Erklärung: was üblich ist, was den Wert beeinflusst, wie er im Vergleich zu deinen letzten Messungen liegt und wann du ärztlich nachfragen solltest.
+- „Massage bauen“ auf der Seite „Manuell“ oder per Sprache: Die App fragt Dauer, Stelle, Technik, Stärke, Luft und Wärme ab, erklärt 4D und Shiatsu und startet die Massage. Du kannst sie auch als Profil speichern.
+- Vor jeder Massage sagt die App an, dass der Sessel jetzt deinen Rücken vermisst, mit 18 wechselnden Texten. Ruhig liegen hilft ihm dabei.
+- Ist deine Gesichtserkennung an, öffnet sich dein Bereich nur noch mit deinem Gesicht, nicht mehr durch Antippen. Erkennt dich die Kamera nicht, hilft eine PIN mit 4 Ziffern. Die App fragt beim nächsten Anmelden danach.
+
+**Sprachbefehle ergänzt**
+
+- „Bau mir eine schöne Massage“, auch gleich mit Wünschen: „Bau mir eine sanfte Massage für den Nacken, 20 Minuten mit Wärme“. Dazu „Was ist 4D?“, „Erklär mir Shiatsu“, „Was ist Akupunktur?“
+- „Wie waren noch mal meine Gesundheitswerte?“, „Was bedeutet mein Puls?“, „Ist mein Blutsauerstoff normal?“, „Erklär mir die Ermüdung“
+- „Starte mein Lieblingsprogramm“, „Such mir einfach ein Programm“: schlägt vor, was du am besten bewertet oder gemerkt hast
+- „Körper strecken“, „Heute war ein langer Tag im Büro“, „Ich habe mich wenig bewegt“
+- „Stell die Zeit dann auf 10 Minuten“, „Timer 20 Minuten“, „Nur eine Stufe runter“ (4D, während der Massage)
+- „Spiele das Album … von …“, „Ja, können wir machen“, „Erklär mir noch mal die aktuelle Massage“
+- „Welches ist mein Lieblingsprogramm?“, „Welches Programm habe ich am meisten benutzt?“, „Welches ist das bestbewertete Programm?“
+- „Zeig mir meine gespeicherten Programme“, „Gehe zu meinem Bereich“, „Gehe zu den Benutzereinstellungen“
+- „Stelle die Displayfarbe auf Grün“, „Mach ein Foto von mir“ (öffnet die Kamera für die Gesichtserkennung)
+
+**Geändert**
+
+- Der Weg zum Schlüssel von ElevenLabs ist an das neue Menü dort angepasst. In der Anleitung unter „Ansagen und Stimme“ öffnet „API-Schlüssel holen“ direkt die richtige Seite.
+
+**Behoben**
+
+- Die Musik sprang schon während des Gesundheitschecks an. Jetzt startet sie erst, wenn die Massage beginnt.
+- „Bein“ in eigenen Profilen hatte keine Wirkung. Jetzt schaltet es die Luft an den Beinen ein.
 
 ### Version 2.3.1 vom 01.01.2027
 
