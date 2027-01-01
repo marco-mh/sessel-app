@@ -2,9 +2,29 @@
 
 Testversion einer Android-App für den Massagesessel. Hier liegen nur die App-Datei und die Angaben zur neuesten Version, die die App beim Update liest.
 
-[Version 2.0.0 laden](https://raw.githubusercontent.com/marco-mh/sessel-app/main/massagesessel-app-2.0.0.apk)
+[Version 2.1.0 laden](https://raw.githubusercontent.com/marco-mh/sessel-app/main/massagesessel-app-2.1.0.apk)
 
 ## Was ist neu
+
+### Version 2.1.0 vom 01.01.2027
+
+**Neu**
+
+- Anmeldung: Beim Öffnen der App und nach dem Standby liegt ein milchiger Bildschirm über allem. Davor stehen die Frage nach der Steckdose, der Ladebalken und die Auswahl, wer entspannen möchte. Ohne Benutzer oder Gast geht es nicht in die App.
+- Gast: für Besuch, mit Standardwerten. Statistik, Bewertung und Gesundheitswerte werden nicht gespeichert.
+- Nach 30 Minuten ohne Eingabe und ohne Massage kommt wieder die Auswahl. Die Zeit stellst du unter Einstellung, „Benutzer“ ein.
+- Eine laufende Massage wird nie gesperrt. Startet die App währenddessen neu, stehen „Massage stoppen“ und „Pause“ neben der Auswahl.
+- Begrüßung mit Namen, auch in den anderen Ansagen ab und zu. Abschalten: Einstellung, „Benutzer“, „Mit Namen ansprechen“.
+
+**Sprachbefehle ergänzt**
+
+- „Gast“, „Neuer Benutzer“ und „Benutzer wechseln“. Bei der Anmeldung reicht auch nur der Name.
+
+**Geändert**
+
+- Wechselt jemand während der Massage den Benutzer, zählt die Massage weiter für den, der sie gestartet hat.
+- Im Fenster der Bewertung steht jetzt, für wen sie gespeichert wird.
+- Die Einstellung „Beim Einschalten fragen“ gibt es nicht mehr, die App fragt jetzt immer.
 
 ### Version 2.0.0 vom 01.01.2027
 
