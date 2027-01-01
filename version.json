@@ -1,11 +1,20 @@
 {
-  "versionCode": 28,
-  "versionName": "2.2.0",
-  "zeit": 1798832173,
-  "datei": "massagesessel-app-2.2.0.apk",
-  "sha256": "491d63650e16e7bd8d984dbbdb8850f3f5e25b4d9a332a87e812cbab67b4a3cb",
-  "neu": "Neu:\n• Gesichtserkennung bei der Anmeldung: Die App schaut kurz durch die Frontkamera und fragt zum Beispiel „Bist du Anna?“. Antippen oder „Ja“ sagen. Von selbst meldet sie niemanden an.\n• Fotos dafür: Einstellung, „Benutzer“, „Bearbeiten“, „Foto aufnehmen“ oder „Bild wählen“. Bis zu 4 Fotos je Benutzer. Erkennung und Fotos bleiben auf dem Tablet, auch nicht im Backup.\n• An und aus: Einstellung, „Benutzer“, „Gesichtserkennung“, beim Bearbeiten auch für eine Person allein. Den Gesundheitsverlauf findest du unter „Mein Bereich“ und auf der Seite „Gesundheit“. Die App-Datei ist durch die Erkennung etwa 5 MB größer.\n• Ordner „Massagesessel“ auf dem Tablet unter „Documents“: je Benutzer „Gesichtserkennung“, „Statistik“ (Tabellen für Excel), „Protokolle“ und „Backup“, dazu ein Backup mit allen zusammen. Die App prüft ihn bei jedem Start und legt Fehlendes neu an. Das Backup auf dem Tablet ist damit von selbst eingerichtet und einmal am Tag an.",
+  "versionCode": 29,
+  "versionName": "2.3.0",
+  "zeit": 1798834358,
+  "datei": "massagesessel-app-2.3.0.apk",
+  "sha256": "738d56913ff43d8e7d780d8e590cf78f3ca79e32cb502bd7ffe446f05453f4a1",
+  "neu": "Neu:\n• Einstellungen des Benutzers direkt erreichbar: auf Home den Namen antippen, dann „Einstellungen“ oben rechts.\n• „Ordner öffnen“ in den Einstellungen eines Benutzers zeigt seinen Ordner mit Fotos, Statistik, Protokollen und Backup.\n• Nach einer Massage kommt die Benutzerauswahl schon nach 5 Minuten ohne Eingabe. Sonst gilt weiter die Zeit unter „Neu anmelden nach“.",
   "verlauf": [
+    {
+      "version": "2.3.0",
+      "datum": "01.01.2027",
+      "neu": [
+        "Einstellungen des Benutzers direkt erreichbar: auf Home den Namen antippen, dann „Einstellungen“ oben rechts.",
+        "„Ordner öffnen“ in den Einstellungen eines Benutzers zeigt seinen Ordner mit Fotos, Statistik, Protokollen und Backup.",
+        "Nach einer Massage kommt die Benutzerauswahl schon nach 5 Minuten ohne Eingabe. Sonst gilt weiter die Zeit unter „Neu anmelden nach“."
+      ]
+    },
     {
       "version": "2.2.0",
       "datum": "01.01.2027",

@@ -2,9 +2,17 @@
 
 Testversion einer Android-App für den Massagesessel. Hier liegen nur die App-Datei und die Angaben zur neuesten Version, die die App beim Update liest.
 
-[Version 2.2.0 laden](https://raw.githubusercontent.com/marco-mh/sessel-app/main/massagesessel-app-2.2.0.apk)
+[Version 2.3.0 laden](https://raw.githubusercontent.com/marco-mh/sessel-app/main/massagesessel-app-2.3.0.apk)
 
 ## Was ist neu
+
+### Version 2.3.0 vom 01.01.2027
+
+**Neu**
+
+- Einstellungen des Benutzers direkt erreichbar: auf Home den Namen antippen, dann „Einstellungen“ oben rechts.
+- „Ordner öffnen“ in den Einstellungen eines Benutzers zeigt seinen Ordner mit Fotos, Statistik, Protokollen und Backup.
+- Nach einer Massage kommt die Benutzerauswahl schon nach 5 Minuten ohne Eingabe. Sonst gilt weiter die Zeit unter „Neu anmelden nach“.
 
 ### Version 2.2.0 vom 01.01.2027
 
