@@ -2,9 +2,35 @@
 
 Testversion einer Android-App für den Massagesessel. Hier liegen nur die App-Datei und die Angaben zur neuesten Version, die die App beim Update liest.
 
-[Version 1.0.4 laden](https://raw.githubusercontent.com/marco-mh/sessel-app/main/massagesessel-app-1.0.4.apk)
+[Version 2.0.0 laden](https://raw.githubusercontent.com/marco-mh/sessel-app/main/massagesessel-app-2.0.0.apk)
 
 ## Was ist neu
+
+### Version 2.0.0 vom 01.01.2027
+
+**Neu**
+
+- Tablet an und Steckdose aus: Die App fragt, ob sie den Massagesessel anschalten soll, zeigt den Fortschritt und fragt danach nach dem Benutzer. Braucht Home Assistant.
+- Bewertung: Nach der Massage fragt die App, wie es war. 1 bis 5 Sterne antippen oder antworten, zum Beispiel „super“ oder „4 Sterne“. Besser bewertete Programme schlägt sie dann zuerst vor. Deine Sterne stehen auch in der Programmliste und in den Kacheln.
+- Anleitung mit Bildern: Einstellung, „Anleitung“ antippen oder „Zeig mir die Anleitung“ sagen. Jede Seite ist erklärt, mit Suche und Sprachbeispielen. Das Fragezeichen an jeder Rubrik der Einstellung und „Wie funktioniert das Backup?“ öffnen die passende Stelle. Die frühere „Hilfe“ heißt „Erlaubnisse prüfen“ (Einstellung, „Tablet“).
+- Zurück: In jedem Fenster gibt es einen Knopf „Zurück“, und die Zurück-Geste von Android schließt erst das Fenster und geht dann auf Home.
+- Backup: Einstellung, „Backup“ sichert alles von selbst auf ein NAS im Heimnetz, in einen Ordner auf dem Tablet oder beides. Wie oft, wie viele Backups bleiben und ab wann die App erinnert, stellst du selbst ein. Mit Home Assistant wartet sie, bis das NAS läuft. Wiederherstellen ergänzt, was fehlt, und löscht nichts.
+- Alle Daten bleiben ohne Zeitgrenze erhalten, mit täglicher Sicherung auf dem Tablet. Unter Mein Bereich, „Verlauf“ steht jede Massage und jede Messung, Monat für Monat zurück. Sicherung teilen und einlesen: Einstellung, „Benutzer“.
+- Mein Bereich: Massagen, Gesamtzeit, Programme mit Anzahl und Zeit, Gesundheitswerte und Gespeichertes, für jeden Benutzer getrennt. Auf Home den Namen antippen.
+- Benutzer: Jeder bekommt seine eigene Stimme, Farbe, Profile und Gesundheitswerte. Anlegen unter Einstellung, „Benutzer“.
+- Beim Einschalten fragt die App, wer heute entspannen möchte. Antippen oder „Ich bin …“ sagen. Lässt sich abschalten.
+- Während der Massage auf Home „Merken“ antippen: 4D, Luft, Rollen und Wärme gelten dann bei jedem Start dieses Programms.
+- Benutzerdefiniert: Ein Profil kann jetzt bis zu 5 Schritte nacheinander haben, jeder mit eigener Technik, Dauer, Wärme, 4D, Tempo und Luft, zusammen bis 40 Minuten. Die Stärke stellst du mit Sanft, Mittel oder Stark auf einmal ein. Starten geht auch bei ausgeschaltetem Sessel und mit „Starte mein Profil …“.
+- Seite Manuell: „Als Profil speichern“ übernimmt die jetzige Einstellung in ein neues Profil.
+- Seite Gesundheit: „Verlauf“ zeigt Blutsauerstoff und Puls über die letzten Messungen.
+- Einstellung, „Stimme“: Statt Elke kann eine Stimme von ElevenLabs sprechen. Kerstin ist schon eingetragen, jede andere geht per Link. Schlüssel eintragen, anhören, alle Sätze einmal laden. Danach geht es ohne Internet. Wie es geht, steht in der Anleitung unter „Ansagen und Stimme“.
+
+**Sprachbefehle ergänzt**
+
+- „Vielleicht doch was für die Füße“, auch für Nacken, Rücken, Beine und andere Stellen.
+- „Mach es sanfter“, „Mach es etwas stärker“, „Alle Programme sanft“ und „Entspannungsmusik“.
+- „Zeigt mir was anderes“ gilt wie „Zeig mir was anderes“.
+- „Schalte die Steckdose vom Sessel ein“ und einfach „Einschalten“ (beides nur mit Home Assistant).
 
 ### Version 1.0.4 vom 31.12.2026
 
