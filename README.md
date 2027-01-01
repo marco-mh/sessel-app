@@ -2,9 +2,18 @@
 
 Testversion einer Android-App für den Massagesessel. Hier liegen nur die App-Datei und die Angaben zur neuesten Version, die die App beim Update liest.
 
-[Version 2.1.0 laden](https://raw.githubusercontent.com/marco-mh/sessel-app/main/massagesessel-app-2.1.0.apk)
+[Version 2.2.0 laden](https://raw.githubusercontent.com/marco-mh/sessel-app/main/massagesessel-app-2.2.0.apk)
 
 ## Was ist neu
+
+### Version 2.2.0 vom 01.01.2027
+
+**Neu**
+
+- Gesichtserkennung bei der Anmeldung: Die App schaut kurz durch die Frontkamera und fragt zum Beispiel „Bist du Anna?“. Antippen oder „Ja“ sagen. Von selbst meldet sie niemanden an.
+- Fotos dafür: Einstellung, „Benutzer“, „Bearbeiten“, „Foto aufnehmen“ oder „Bild wählen“. Bis zu 4 Fotos je Benutzer. Erkennung und Fotos bleiben auf dem Tablet, auch nicht im Backup.
+- An und aus: Einstellung, „Benutzer“, „Gesichtserkennung“, beim Bearbeiten auch für eine Person allein. Den Gesundheitsverlauf findest du unter „Mein Bereich“ und auf der Seite „Gesundheit“. Die App-Datei ist durch die Erkennung etwa 5 MB größer.
+- Ordner „Massagesessel“ auf dem Tablet unter „Documents“: je Benutzer „Gesichtserkennung“, „Statistik“ (Tabellen für Excel), „Protokolle“ und „Backup“, dazu ein Backup mit allen zusammen. Die App prüft ihn bei jedem Start und legt Fehlendes neu an. Das Backup auf dem Tablet ist damit von selbst eingerichtet und einmal am Tag an.
 
 ### Version 2.1.0 vom 01.01.2027
 

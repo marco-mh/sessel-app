@@ -1,11 +1,21 @@
 {
-  "versionCode": 27,
-  "versionName": "2.1.0",
-  "zeit": 1798827607,
-  "datei": "massagesessel-app-2.1.0.apk",
-  "sha256": "aca20014f0ec2e9b6f2b4b7a41242cea6cd2ab00fbc5e3124d803511a9358657",
-  "neu": "Neu:\n• Anmeldung: Beim Öffnen der App und nach dem Standby liegt ein milchiger Bildschirm über allem. Davor stehen die Frage nach der Steckdose, der Ladebalken und die Auswahl, wer entspannen möchte. Ohne Benutzer oder Gast geht es nicht in die App.\n• Gast: für Besuch, mit Standardwerten. Statistik, Bewertung und Gesundheitswerte werden nicht gespeichert.\n• Nach 30 Minuten ohne Eingabe und ohne Massage kommt wieder die Auswahl. Die Zeit stellst du unter Einstellung, „Benutzer“ ein.\n• Eine laufende Massage wird nie gesperrt. Startet die App währenddessen neu, stehen „Massage stoppen“ und „Pause“ neben der Auswahl.\n• Begrüßung mit Namen, auch in den anderen Ansagen ab und zu. Abschalten: Einstellung, „Benutzer“, „Mit Namen ansprechen“.\nSprachbefehle ergänzt:\n• „Gast“, „Neuer Benutzer“ und „Benutzer wechseln“. Bei der Anmeldung reicht auch nur der Name.\nGeändert:\n• Wechselt jemand während der Massage den Benutzer, zählt die Massage weiter für den, der sie gestartet hat.\n• Im Fenster der Bewertung steht jetzt, für wen sie gespeichert wird.\n• Die Einstellung „Beim Einschalten fragen“ gibt es nicht mehr, die App fragt jetzt immer.",
+  "versionCode": 28,
+  "versionName": "2.2.0",
+  "zeit": 1798832173,
+  "datei": "massagesessel-app-2.2.0.apk",
+  "sha256": "491d63650e16e7bd8d984dbbdb8850f3f5e25b4d9a332a87e812cbab67b4a3cb",
+  "neu": "Neu:\n• Gesichtserkennung bei der Anmeldung: Die App schaut kurz durch die Frontkamera und fragt zum Beispiel „Bist du Anna?“. Antippen oder „Ja“ sagen. Von selbst meldet sie niemanden an.\n• Fotos dafür: Einstellung, „Benutzer“, „Bearbeiten“, „Foto aufnehmen“ oder „Bild wählen“. Bis zu 4 Fotos je Benutzer. Erkennung und Fotos bleiben auf dem Tablet, auch nicht im Backup.\n• An und aus: Einstellung, „Benutzer“, „Gesichtserkennung“, beim Bearbeiten auch für eine Person allein. Den Gesundheitsverlauf findest du unter „Mein Bereich“ und auf der Seite „Gesundheit“. Die App-Datei ist durch die Erkennung etwa 5 MB größer.\n• Ordner „Massagesessel“ auf dem Tablet unter „Documents“: je Benutzer „Gesichtserkennung“, „Statistik“ (Tabellen für Excel), „Protokolle“ und „Backup“, dazu ein Backup mit allen zusammen. Die App prüft ihn bei jedem Start und legt Fehlendes neu an. Das Backup auf dem Tablet ist damit von selbst eingerichtet und einmal am Tag an.",
   "verlauf": [
+    {
+      "version": "2.2.0",
+      "datum": "01.01.2027",
+      "neu": [
+        "Gesichtserkennung bei der Anmeldung: Die App schaut kurz durch die Frontkamera und fragt zum Beispiel „Bist du Anna?“. Antippen oder „Ja“ sagen. Von selbst meldet sie niemanden an.",
+        "Fotos dafür: Einstellung, „Benutzer“, „Bearbeiten“, „Foto aufnehmen“ oder „Bild wählen“. Bis zu 4 Fotos je Benutzer. Erkennung und Fotos bleiben auf dem Tablet, auch nicht im Backup.",
+        "An und aus: Einstellung, „Benutzer“, „Gesichtserkennung“, beim Bearbeiten auch für eine Person allein. Den Gesundheitsverlauf findest du unter „Mein Bereich“ und auf der Seite „Gesundheit“. Die App-Datei ist durch die Erkennung etwa 5 MB größer.",
+        "Ordner „Massagesessel“ auf dem Tablet unter „Documents“: je Benutzer „Gesichtserkennung“, „Statistik“ (Tabellen für Excel), „Protokolle“ und „Backup“, dazu ein Backup mit allen zusammen. Die App prüft ihn bei jedem Start und legt Fehlendes neu an. Das Backup auf dem Tablet ist damit von selbst eingerichtet und einmal am Tag an."
+      ]
+    },
     {
       "version": "2.1.0",
       "datum": "01.01.2027",
