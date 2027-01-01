@@ -2,9 +2,23 @@
 
 Testversion einer Android-App für den Massagesessel. Hier liegen nur die App-Datei und die Angaben zur neuesten Version, die die App beim Update liest.
 
-[Version 2.3.0 laden](https://raw.githubusercontent.com/marco-mh/sessel-app/main/massagesessel-app-2.3.0.apk)
+[Version 2.3.1 laden](https://raw.githubusercontent.com/marco-mh/sessel-app/main/massagesessel-app-2.3.1.apk)
 
 ## Was ist neu
+
+### Version 2.3.1 vom 01.01.2027
+
+**Neu**
+
+- Der Name des Benutzers steht oben auf jeder Seite. Antippen öffnet „Mein Bereich“.
+- Rotes „Abmelden“ in „Mein Bereich“ führt zurück zur Benutzerauswahl. Es ersetzt „Wechseln“.
+- Solange die Kamera ein Gesicht sucht, zeigt rechts ein blinkender Pfeil zur Kamera.
+- Ein erkanntes Gesicht meldet jetzt direkt an, ohne Nachfrage. Falsche Person: „Abmelden“.
+- Nicht verstandene Sätze stehen wieder in einer Datei für alle, im Ordner „Massagesessel“, „Protokolle“.
+
+**Sprachbefehle ergänzt**
+
+- „Abmelden“, „Melde mich ab“
 
 ### Version 2.3.0 vom 01.01.2027
 

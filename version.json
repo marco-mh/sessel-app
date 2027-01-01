@@ -1,11 +1,25 @@
 {
-  "versionCode": 29,
-  "versionName": "2.3.0",
-  "zeit": 1798834358,
-  "datei": "massagesessel-app-2.3.0.apk",
-  "sha256": "738d56913ff43d8e7d780d8e590cf78f3ca79e32cb502bd7ffe446f05453f4a1",
-  "neu": "Neu:\n• Einstellungen des Benutzers direkt erreichbar: auf Home den Namen antippen, dann „Einstellungen“ oben rechts.\n• „Ordner öffnen“ in den Einstellungen eines Benutzers zeigt seinen Ordner mit Fotos, Statistik, Protokollen und Backup.\n• Nach einer Massage kommt die Benutzerauswahl schon nach 5 Minuten ohne Eingabe. Sonst gilt weiter die Zeit unter „Neu anmelden nach“.",
+  "versionCode": 30,
+  "versionName": "2.3.1",
+  "zeit": 1798835833,
+  "datei": "massagesessel-app-2.3.1.apk",
+  "sha256": "9dbe6969645799283e1c674d0d4123121d80462d3f6a1ec8e80871341d1f6e07",
+  "neu": "Neu:\n• Der Name des Benutzers steht oben auf jeder Seite. Antippen öffnet „Mein Bereich“.\n• Rotes „Abmelden“ in „Mein Bereich“ führt zurück zur Benutzerauswahl. Es ersetzt „Wechseln“.\n• Solange die Kamera ein Gesicht sucht, zeigt rechts ein blinkender Pfeil zur Kamera.\n• Ein erkanntes Gesicht meldet jetzt direkt an, ohne Nachfrage. Falsche Person: „Abmelden“.\n• Nicht verstandene Sätze stehen wieder in einer Datei für alle, im Ordner „Massagesessel“, „Protokolle“.\nSprachbefehle ergänzt:\n• „Abmelden“, „Melde mich ab“",
   "verlauf": [
+    {
+      "version": "2.3.1",
+      "datum": "01.01.2027",
+      "neu": [
+        "Der Name des Benutzers steht oben auf jeder Seite. Antippen öffnet „Mein Bereich“.",
+        "Rotes „Abmelden“ in „Mein Bereich“ führt zurück zur Benutzerauswahl. Es ersetzt „Wechseln“.",
+        "Solange die Kamera ein Gesicht sucht, zeigt rechts ein blinkender Pfeil zur Kamera.",
+        "Ein erkanntes Gesicht meldet jetzt direkt an, ohne Nachfrage. Falsche Person: „Abmelden“.",
+        "Nicht verstandene Sätze stehen wieder in einer Datei für alle, im Ordner „Massagesessel“, „Protokolle“."
+      ],
+      "sprache": [
+        "„Abmelden“, „Melde mich ab“"
+      ]
+    },
     {
       "version": "2.3.0",
       "datum": "01.01.2027",
