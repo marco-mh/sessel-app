@@ -1,11 +1,23 @@
 {
-  "versionCode": 32,
-  "versionName": "2.4.0",
-  "zeit": 1798852001,
-  "datei": "massagesessel-app-2.4.0.apk",
-  "sha256": "56ad302aab36d5de1910af693c3a6eccc09d8e2f6c952d0acf9ca66207e8f948",
-  "neu": "Neu:\n• „Massage bauen“: Du kannst mehrere Techniken wählen, bis zu 5. Der Sessel macht sie nacheinander in der Reihenfolge, in der du sie antippst, die Zeit wird gleich aufgeteilt.\n• „Massage bauen“ fragt jetzt auch, ob die Fußrollen an sein sollen.\n• Nach einer gebauten Massage fragt die App, ob du sie speichern möchtest. Beim Gast nicht.\n• Gebaute Massagen und eigene Profile: Der Sessel hält kurz an, die App stellt alles ein, erst dann beginnt die Massage.\n• Sanft, Mittel und Stark stellen auch die Fußrollen ein: Stufe 1, 2 und 3. Sind die Fußrollen aus, bleiben sie aus.\n• Wartung unter Einstellung, „Sessel“: 8 Aufgaben mit Schritten zum Abhaken, Material und was du nicht benutzen darfst, Erinnerung und ein Protokoll mit Datum, Name und Notiz.\nSprachbefehle ergänzt:\n• „Erst kneten, dann Shiatsu und 4D“, „Bau mir eine Massage mit Klopfen und Schultergriff“\n• „Zeig mir die Wartung“, „Womit reinige ich den Sessel?“, „Wartungsprotokoll“",
+  "versionCode": 33,
+  "versionName": "2.4.1",
+  "zeit": 1798884998,
+  "datei": "massagesessel-app-2.4.1.apk",
+  "sha256": "64dc2b2f590b76728ce27bf6c535504c88a5efe93b8a5d9857ae9037751f3e6b",
+  "neu": "Neu:\n• „Massage bauen“ fragt jetzt auch nach der Position: Normalposition, Zero 1 oder Zero 2.\n• „Benutzerdefiniert“ zeigt jetzt auch die Programme, die du mit „Merken“ gespeichert hast.\nBehoben:\n• Eine eigene Massage startet jetzt auch, wenn der Sessel kurz nach der letzten Massage noch liegt.\n• „Mein Bereich“, „Gespeichert“: Eigene Massagen lassen sich jetzt dort löschen, mit Rückfrage.",
   "verlauf": [
+    {
+      "version": "2.4.1",
+      "datum": "02.01.2027",
+      "neu": [
+        "„Massage bauen“ fragt jetzt auch nach der Position: Normalposition, Zero 1 oder Zero 2.",
+        "„Benutzerdefiniert“ zeigt jetzt auch die Programme, die du mit „Merken“ gespeichert hast."
+      ],
+      "behoben": [
+        "Eine eigene Massage startet jetzt auch, wenn der Sessel kurz nach der letzten Massage noch liegt.",
+        "„Mein Bereich“, „Gespeichert“: Eigene Massagen lassen sich jetzt dort löschen, mit Rückfrage."
+      ]
+    },
     {
       "version": "2.4.0",
       "datum": "02.01.2027",

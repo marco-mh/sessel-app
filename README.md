@@ -2,9 +2,21 @@
 
 Testversion einer Android-App für den Massagesessel. Hier liegen nur die App-Datei und die Angaben zur neuesten Version, die die App beim Update liest.
 
-[Version 2.4.0 laden](https://raw.githubusercontent.com/marco-mh/sessel-app/main/massagesessel-app-2.4.0.apk)
+[Version 2.4.1 laden](https://raw.githubusercontent.com/marco-mh/sessel-app/main/massagesessel-app-2.4.1.apk)
 
 ## Was ist neu
+
+### Version 2.4.1 vom 02.01.2027
+
+**Neu**
+
+- „Massage bauen“ fragt jetzt auch nach der Position: Normalposition, Zero 1 oder Zero 2.
+- „Benutzerdefiniert“ zeigt jetzt auch die Programme, die du mit „Merken“ gespeichert hast.
+
+**Behoben**
+
+- Eine eigene Massage startet jetzt auch, wenn der Sessel kurz nach der letzten Massage noch liegt.
+- „Mein Bereich“, „Gespeichert“: Eigene Massagen lassen sich jetzt dort löschen, mit Rückfrage.
 
 ### Version 2.4.0 vom 02.01.2027
 
