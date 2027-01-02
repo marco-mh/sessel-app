@@ -2,9 +2,15 @@
 
 Testversion einer Android-App für den Massagesessel. Hier liegen nur die App-Datei und die Angaben zur neuesten Version, die die App beim Update liest.
 
-[Version 2.4.1 laden](https://raw.githubusercontent.com/marco-mh/sessel-app/main/massagesessel-app-2.4.1.apk)
+[Version 2.4.2 laden](https://raw.githubusercontent.com/marco-mh/sessel-app/main/massagesessel-app-2.4.2.apk)
 
 ## Was ist neu
+
+### Version 2.4.2 vom 02.01.2027
+
+**Behoben**
+
+- Ein Programm, das du kurz nach einer Massage startest, wartet jetzt, bis der Sessel aufrecht steht, und startet dann von selbst.
 
 ### Version 2.4.1 vom 02.01.2027
 

@@ -1,11 +1,18 @@
 {
-  "versionCode": 33,
-  "versionName": "2.4.1",
-  "zeit": 1798884998,
-  "datei": "massagesessel-app-2.4.1.apk",
-  "sha256": "64dc2b2f590b76728ce27bf6c535504c88a5efe93b8a5d9857ae9037751f3e6b",
-  "neu": "Neu:\n• „Massage bauen“ fragt jetzt auch nach der Position: Normalposition, Zero 1 oder Zero 2.\n• „Benutzerdefiniert“ zeigt jetzt auch die Programme, die du mit „Merken“ gespeichert hast.\nBehoben:\n• Eine eigene Massage startet jetzt auch, wenn der Sessel kurz nach der letzten Massage noch liegt.\n• „Mein Bereich“, „Gespeichert“: Eigene Massagen lassen sich jetzt dort löschen, mit Rückfrage.",
+  "versionCode": 34,
+  "versionName": "2.4.2",
+  "zeit": 1798889162,
+  "datei": "massagesessel-app-2.4.2.apk",
+  "sha256": "06c8516003dbf37ccdbbe812cab8a5214f438f1485227f19106263f70b073847",
+  "neu": "Behoben:\n• Ein Programm, das du kurz nach einer Massage startest, wartet jetzt, bis der Sessel aufrecht steht, und startet dann von selbst.",
   "verlauf": [
+    {
+      "version": "2.4.2",
+      "datum": "02.01.2027",
+      "behoben": [
+        "Ein Programm, das du kurz nach einer Massage startest, wartet jetzt, bis der Sessel aufrecht steht, und startet dann von selbst."
+      ]
+    },
     {
       "version": "2.4.1",
       "datum": "02.01.2027",
