@@ -2,9 +2,25 @@
 
 Testversion einer Android-App für den Massagesessel. Hier liegen nur die App-Datei und die Angaben zur neuesten Version, die die App beim Update liest.
 
-[Version 2.3.2 laden](https://raw.githubusercontent.com/marco-mh/sessel-app/main/massagesessel-app-2.3.2.apk)
+[Version 2.4.0 laden](https://raw.githubusercontent.com/marco-mh/sessel-app/main/massagesessel-app-2.4.0.apk)
 
 ## Was ist neu
+
+### Version 2.4.0 vom 02.01.2027
+
+**Neu**
+
+- „Massage bauen“: Du kannst mehrere Techniken wählen, bis zu 5. Der Sessel macht sie nacheinander in der Reihenfolge, in der du sie antippst, die Zeit wird gleich aufgeteilt.
+- „Massage bauen“ fragt jetzt auch, ob die Fußrollen an sein sollen.
+- Nach einer gebauten Massage fragt die App, ob du sie speichern möchtest. Beim Gast nicht.
+- Gebaute Massagen und eigene Profile: Der Sessel hält kurz an, die App stellt alles ein, erst dann beginnt die Massage.
+- Sanft, Mittel und Stark stellen auch die Fußrollen ein: Stufe 1, 2 und 3. Sind die Fußrollen aus, bleiben sie aus.
+- Wartung unter Einstellung, „Sessel“: 8 Aufgaben mit Schritten zum Abhaken, Material und was du nicht benutzen darfst, Erinnerung und ein Protokoll mit Datum, Name und Notiz.
+
+**Sprachbefehle ergänzt**
+
+- „Erst kneten, dann Shiatsu und 4D“, „Bau mir eine Massage mit Klopfen und Schultergriff“
+- „Zeig mir die Wartung“, „Womit reinige ich den Sessel?“, „Wartungsprotokoll“
 
 ### Version 2.3.2 vom 02.01.2027
 

@@ -1,11 +1,27 @@
 {
-  "versionCode": 31,
-  "versionName": "2.3.2",
-  "zeit": 1798846797,
-  "datei": "massagesessel-app-2.3.2.apk",
-  "sha256": "ec6bc420e248b20c337cd557ed2bf1ea8f120531fa610665dbc5f4fdfa46b525",
-  "neu": "Neu:\n• Vorschläge richten sich stärker nach dir: Bewertungen zählen mehr, je mehr es sind, und Programme mit „Merken“ zählen einen halben Stern extra. Das gilt jetzt auch für den Vorschlag nach dem Gesundheitscheck. Die App sagt dazu, wenn dir etwas schon gut gefallen hat.\n• Gesundheitswerte mit Erklärung: was üblich ist, was den Wert beeinflusst, wie er im Vergleich zu deinen letzten Messungen liegt und wann du ärztlich nachfragen solltest.\n• „Massage bauen“ auf der Seite „Manuell“ oder per Sprache: Die App fragt Dauer, Stelle, Technik, Stärke, Luft und Wärme ab, erklärt 4D und Shiatsu und startet die Massage. Du kannst sie auch als Profil speichern.\n• Vor jeder Massage sagt die App an, dass der Sessel jetzt deinen Rücken vermisst, mit 18 wechselnden Texten. Ruhig liegen hilft ihm dabei.\n• Ist deine Gesichtserkennung an, öffnet sich dein Bereich nur noch mit deinem Gesicht, nicht mehr durch Antippen. Erkennt dich die Kamera nicht, hilft eine PIN mit 4 Ziffern. Die App fragt beim nächsten Anmelden danach.\nSprachbefehle ergänzt:\n• „Bau mir eine schöne Massage“, auch gleich mit Wünschen: „Bau mir eine sanfte Massage für den Nacken, 20 Minuten mit Wärme“. Dazu „Was ist 4D?“, „Erklär mir Shiatsu“, „Was ist Akupunktur?“\n• „Wie waren noch mal meine Gesundheitswerte?“, „Was bedeutet mein Puls?“, „Ist mein Blutsauerstoff normal?“, „Erklär mir die Ermüdung“\n• „Starte mein Lieblingsprogramm“, „Such mir einfach ein Programm“: schlägt vor, was du am besten bewertet oder gemerkt hast\n• „Körper strecken“, „Heute war ein langer Tag im Büro“, „Ich habe mich wenig bewegt“\n• „Stell die Zeit dann auf 10 Minuten“, „Timer 20 Minuten“, „Nur eine Stufe runter“ (4D, während der Massage)\n• „Spiele das Album … von …“, „Ja, können wir machen“, „Erklär mir noch mal die aktuelle Massage“\n• „Welches ist mein Lieblingsprogramm?“, „Welches Programm habe ich am meisten benutzt?“, „Welches ist das bestbewertete Programm?“\n• „Zeig mir meine gespeicherten Programme“, „Gehe zu meinem Bereich“, „Gehe zu den Benutzereinstellungen“\n• „Stelle die Displayfarbe auf Grün“, „Mach ein Foto von mir“ (öffnet die Kamera für die Gesichtserkennung)\nGeändert:\n• Der Weg zum Schlüssel von ElevenLabs ist an das neue Menü dort angepasst. In der Anleitung unter „Ansagen und Stimme“ öffnet „API-Schlüssel holen“ direkt die richtige Seite.\nBehoben:\n• Die Musik sprang schon während des Gesundheitschecks an. Jetzt startet sie erst, wenn die Massage beginnt.\n• „Bein“ in eigenen Profilen hatte keine Wirkung. Jetzt schaltet es die Luft an den Beinen ein.",
+  "versionCode": 32,
+  "versionName": "2.4.0",
+  "zeit": 1798852001,
+  "datei": "massagesessel-app-2.4.0.apk",
+  "sha256": "56ad302aab36d5de1910af693c3a6eccc09d8e2f6c952d0acf9ca66207e8f948",
+  "neu": "Neu:\n• „Massage bauen“: Du kannst mehrere Techniken wählen, bis zu 5. Der Sessel macht sie nacheinander in der Reihenfolge, in der du sie antippst, die Zeit wird gleich aufgeteilt.\n• „Massage bauen“ fragt jetzt auch, ob die Fußrollen an sein sollen.\n• Nach einer gebauten Massage fragt die App, ob du sie speichern möchtest. Beim Gast nicht.\n• Gebaute Massagen und eigene Profile: Der Sessel hält kurz an, die App stellt alles ein, erst dann beginnt die Massage.\n• Sanft, Mittel und Stark stellen auch die Fußrollen ein: Stufe 1, 2 und 3. Sind die Fußrollen aus, bleiben sie aus.\n• Wartung unter Einstellung, „Sessel“: 8 Aufgaben mit Schritten zum Abhaken, Material und was du nicht benutzen darfst, Erinnerung und ein Protokoll mit Datum, Name und Notiz.\nSprachbefehle ergänzt:\n• „Erst kneten, dann Shiatsu und 4D“, „Bau mir eine Massage mit Klopfen und Schultergriff“\n• „Zeig mir die Wartung“, „Womit reinige ich den Sessel?“, „Wartungsprotokoll“",
   "verlauf": [
+    {
+      "version": "2.4.0",
+      "datum": "02.01.2027",
+      "neu": [
+        "„Massage bauen“: Du kannst mehrere Techniken wählen, bis zu 5. Der Sessel macht sie nacheinander in der Reihenfolge, in der du sie antippst, die Zeit wird gleich aufgeteilt.",
+        "„Massage bauen“ fragt jetzt auch, ob die Fußrollen an sein sollen.",
+        "Nach einer gebauten Massage fragt die App, ob du sie speichern möchtest. Beim Gast nicht.",
+        "Gebaute Massagen und eigene Profile: Der Sessel hält kurz an, die App stellt alles ein, erst dann beginnt die Massage.",
+        "Sanft, Mittel und Stark stellen auch die Fußrollen ein: Stufe 1, 2 und 3. Sind die Fußrollen aus, bleiben sie aus.",
+        "Wartung unter Einstellung, „Sessel“: 8 Aufgaben mit Schritten zum Abhaken, Material und was du nicht benutzen darfst, Erinnerung und ein Protokoll mit Datum, Name und Notiz."
+      ],
+      "sprache": [
+        "„Erst kneten, dann Shiatsu und 4D“, „Bau mir eine Massage mit Klopfen und Schultergriff“",
+        "„Zeig mir die Wartung“, „Womit reinige ich den Sessel?“, „Wartungsprotokoll“"
+      ]
+    },
     {
       "version": "2.3.2",
       "datum": "02.01.2027",
